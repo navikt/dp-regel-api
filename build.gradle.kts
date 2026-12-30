@@ -21,7 +21,7 @@ dependencies {
     implementation(project(":dagpenger-events"))
     implementation(libs.bundles.jackson)
 
-    val kafkaVersion = "8.4.1-ce"
+    val kafkaVersion = "8.4.2-ce"
     implementation("org.apache.kafka:kafka-clients:$kafkaVersion")
     implementation("org.apache.kafka:kafka-streams:$kafkaVersion")
 
